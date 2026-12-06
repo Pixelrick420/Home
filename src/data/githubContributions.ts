@@ -1,11 +1,4 @@
 export const rawContributions: Array<{ date: string; count: number }> = [
-  { date: "2025-11-30", count: 0 },
-  { date: "2025-12-01", count: 0 },
-  { date: "2025-12-02", count: 0 },
-  { date: "2025-12-03", count: 0 },
-  { date: "2025-12-04", count: 1 },
-  { date: "2025-12-05", count: 0 },
-  { date: "2025-12-06", count: 2 },
   { date: "2025-12-07", count: 6 },
   { date: "2025-12-08", count: 0 },
   { date: "2025-12-09", count: 1 },
@@ -364,4 +357,11 @@ export const rawContributions: Array<{ date: string; count: number }> = [
   { date: "2026-11-27", count: 0 },
   { date: "2026-11-28", count: 4 },
   { date: "2026-11-29", count: 0 },
+  { date: "2026-11-30", count: 1 },
+  { date: "2026-12-01", count: 2 },
+  { date: "2026-12-02", count: 5 },
+  { date: "2026-12-03", count: 5 },
+  { date: "2026-12-04", count: 1 },
+  { date: "2026-12-05", count: 3 },
+  { date: "2026-12-06", count: 0 },
 ];
